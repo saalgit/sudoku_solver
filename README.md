@@ -1,2 +1,2 @@
 # sudoku_solver
-Python program to solve simple to moderate sudoku problems
+Python program to solve simple to moderate level sudoku problems
